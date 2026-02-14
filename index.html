@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>情人节特别祝福</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 加载屏幕 -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-heart">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div class="loading-text">正在准备惊喜...</div>
+        </div>
+    </div>
+    <!-- 心形粒子背景容器 -->
+    <div id="particles-container"></div>
+
+    <!-- 背景音乐 -->
+    <audio id="background-music" loop>
+        <source src="assets/sounds/love_song.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-control" class="music-button">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <!-- 首页欢迎区 -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">致我最爱的人</h1>
+            <p class="hero-subtitle">情人节快乐，愿我们的爱情永远甜蜜</p>
+            <button id="start-journey" class="btn-primary">开始我们的回忆之旅</button>
+        </div>
+    </section>
+
+    <!-- 照片展示区 -->
+    <section id="photo-gallery" class="gallery-section">
+        <h2 class="section-title">我们的美好回忆</h2>
+        <div class="gallery-container">
+            <div class="gallery-wrapper">
+                <!-- 照片1 -->
+                <div class="gallery-item" data-index="0">
+                    <img src="assets/images/photo1.jpg" alt="婚礼现场" class="gallery-img">
+                    <div class="gallery-caption">婚礼现场 - 我们最幸福的时刻</div>
+                </div>
+                <!-- 照片2 -->
+                <div class="gallery-item" data-index="1">
+                    <img src="assets/images/photo2.jpg" alt="牵手凝望" class="gallery-img">
+                    <div class="gallery-caption">牵手凝望 - 眼里只有彼此</div>
+                </div>
+                <!-- 照片3 -->
+                <div class="gallery-item" data-index="2">
+                    <img src="assets/images/photo3.jpg" alt="翩翩起舞" class="gallery-img">
+                    <div class="gallery-caption">翩翩起舞 - 爱情的华尔兹</div>
+                </div>
+                <!-- 照片4 -->
+                <div class="gallery-item" data-index="3">
+                    <img src="assets/images/photo4.jpg" alt="街头漫步" class="gallery-img">
+                    <div class="gallery-caption">街头漫步 - 一起走过的路</div>
+                </div>
+                <!-- 照片5 -->
+                <div class="gallery-item" data-index="4">
+                    <img src="assets/images/photo5.jpg" alt="结婚登记" class="gallery-img">
+                    <div class="gallery-caption">结婚登记 - 2025年4月15日，我们成为合法夫妻</div>
+                </div>
+                <!-- 照片6 -->
+                <div class="gallery-item" data-index="5">
+                    <img src="assets/images/photo6.jpg" alt="深情对视" class="gallery-img">
+                    <div class="gallery-caption">深情对视 - 无需言语的默契</div>
+                </div>
+                <!-- 照片7 -->
+                <div class="gallery-item" data-index="6">
+                    <img src="assets/images/photo7.jpg" alt="湖边留影" class="gallery-img">
+                    <div class="gallery-caption">湖边留影 - 美丽的风景，最美的你</div>
+                </div>
+                <!-- 照片8 -->
+                <div class="gallery-item" data-index="7">
+                    <img src="assets/images/photo8.jpg" alt="林间漫步" class="gallery-img">
+                    <div class="gallery-caption">林间漫步 - 与你同在的每一天都很美好</div>
+                </div>
+                <!-- 照片9 -->
+                <div class="gallery-item" data-index="8">
+                    <img src="assets/images/photo9.jpg" alt="甜蜜相拥" class="gallery-img">
+                    <div class="gallery-caption">甜蜜相拥 - 愿时光就此停留</div>
+                </div>
+            </div>
+            <!-- 轮播控制按钮 -->
+            <button class="carousel-control prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-control next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <!-- 照片导航指示器 -->
+        <div class="gallery-nav"></div>
+    </section>
+
+    <!-- 祝福话语区 -->
+    <section id="love-messages" class="messages-section">
+        <h2 class="section-title">我的真心话</h2>
+        <div class="messages-container">
+            <div class="message-item">
+                <p class="message-text">亲爱的，从我们相遇的那一刻起，我就知道你是我生命中最重要的人。</p>
+            </div>
+            <div class="message-item">
+                <p class="message-text">每一次看到你的笑容，我的心都会融化。你是我每天醒来的动力，是我每晚入睡前的思念。</p>
+            </div>
+            <div class="message-item">
+                <p class="message-text">我们一起经历了那么多美好的时光，从恋爱到结婚，每一步都让我更加珍惜你。</p>
+            </div>
+            <div class="message-item">
+                <p class="message-text">未来的日子里，我会一直陪在你身边，无论风雨，无论顺境，我们一起面对。</p>
+            </div>
+            <div class="message-item">
+                <p class="message-text">你是我生命中最美好的礼物，我爱你，不仅仅是今天，而是每一天，直到永远。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 互动区 -->
+    <section id="interaction" class="interaction-section">
+        <h2 class="section-title">爱的互动</h2>
+        <div class="interaction-container">
+            <div class="heart-button-container">
+                <button id="love-button" class="heart-button">
+                    <i class="fas fa-heart"></i>
+                </button>
+                <p class="heart-message">点击心形，送出你的爱意</p>
+            </div>
+            <div class="love-declaration">
+                <h3>爱的宣言</h3>
+                <p>愿我们的爱情像这些照片一样，永远美丽，永远珍贵。</p>
+                <p>执子之手，与子偕老。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2026 情人节特别祝福</p>
+            <p>爱你的人</p>
+        </div>
+    </footer>
+
+    <!-- 照片查看器 -->
+    <div id="photo-viewer" class="photo-viewer">
+        <div class="viewer-content">
+            <button class="viewer-close"><i class="fas fa-times"></i></button>
+            <img id="viewer-img" src="" alt="查看照片" class="viewer-img">
+            <div id="viewer-caption" class="viewer-caption"></div>
+            <button class="viewer-nav prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="viewer-nav next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <!-- 引入JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
